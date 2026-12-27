@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://youtu.be/CvBApJZyIuU"><img src="docs/demo.gif" alt="Reelify demo: watch a reel, order from the menu, then follow the order as the restaurant updates it" width="300"></a>
+</p>
+
 # Reelify - Food Reel Social Platform
 
 ## Introduction
